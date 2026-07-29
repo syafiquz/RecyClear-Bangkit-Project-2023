@@ -1,0 +1,28 @@
+START VGG16 (preprocess_input + augmentasi)
+CLASS ORDER: ['HDPE', 'LDPE', 'PET', 'PP', 'PS', 'PVC']
+  HDPE : 66 (train 56 / val 10)
+  LDPE : 53 (train 45 / val 8)
+  PET  : 54 (train 46 / val 8)
+  PP   : 54 (train 46 / val 8)
+  PS   : 50 (train 42 / val 8)
+  PVC  : 52 (train 44 / val 8)
+train 279 | val 50
+VGG16 loaded
+Extract features (train, dengan augmentasi)...
+  + orig selesai
+  + hflip selesai
+  + vflip selesai
+  + rot90 selesai
+  + rot270 selesai
+features Ftr=(1395, 9, 9, 512) Fva=(50, 9, 9, 512)
+Train head...
+BEST val_accuracy (head): 0.9000
+SAVED model_vgg16.json + model_vgg16.h5 + labels_vgg16.json
+VAL accuracy (end-to-end): 0.9000
+   HDPE : 8/10 benar
+   LDPE : 7/8 benar
+   PET  : 8/8 benar
+   PP   : 8/8 benar
+   PS   : 7/8 benar
+   PVC  : 7/8 benar
+DONE
